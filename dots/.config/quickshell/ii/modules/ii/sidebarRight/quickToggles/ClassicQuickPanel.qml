@@ -30,6 +30,9 @@ AbstractQuickPanel {
                 root.openBluetoothDialog();
             }
         }
+        DarkMode {
+            altAction: () => root.openDarkModeDialog()
+        }
         NightLight {}
         GameMode {}
         IdleInhibitor {}

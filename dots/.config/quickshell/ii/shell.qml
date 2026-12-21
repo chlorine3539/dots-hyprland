@@ -25,6 +25,7 @@ ShellRoot {
     Component.onCompleted: {
         MaterialThemeLoader.reapplyTheme()
         Hyprsunset.load()
+        ThemeMode.load()
         FirstRunExperience.load()
         ConflictKiller.load()
         Cliphist.refresh()

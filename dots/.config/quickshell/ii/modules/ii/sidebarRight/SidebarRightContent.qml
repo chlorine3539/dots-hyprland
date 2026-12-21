@@ -26,6 +26,7 @@ Item {
     property bool showAudioInputDialog: false
     property bool showBluetoothDialog: false
     property bool showNightLightDialog: false
+    property bool showDarkModeDialog: false
     property bool showWifiDialog: false
     property bool editMode: false
 
@@ -144,6 +145,11 @@ Item {
     }
 
     ToggleDialog {
+        shownPropertyString: "showDarkModeDialog"
+        dialog: DarkModeDialog {}
+    }
+
+    ToggleDialog {
         shownPropertyString: "showWifiDialog"
         dialog: WifiDialog {}
         onShownChanged: {
@@ -200,6 +206,9 @@ Item {
             }
             function onOpenNightLightDialog() {
                 root.showNightLightDialog = true;
+            }
+            function onOpenDarkModeDialog() {
+                root.showDarkModeDialog = true;
             }
             function onOpenWifiDialog() {
                 root.showWifiDialog = true;

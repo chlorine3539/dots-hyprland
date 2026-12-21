@@ -18,6 +18,7 @@ DelegateChooser {
     signal openAudioInputDialog()
     signal openBluetoothDialog()
     signal openNightLightDialog()
+    signal openDarkModeDialog()
     signal openWifiDialog()
 
     role: "type"
@@ -81,6 +82,7 @@ DelegateChooser {
         baseCellHeight: root.baseCellHeight
         cellSpacing: root.spacing
         cellSize: modelData.size
+        altAction: () => root.openDarkModeDialog()
     } }
 
     DelegateChoice { roleValue: "colorPicker"; AndroidColorPickerToggle {
@@ -107,6 +109,7 @@ DelegateChooser {
         baseCellHeight: root.baseCellHeight
         cellSpacing: root.spacing
         cellSize: modelData.size
+        altAction: () => root.openDarkModeDialog()
     } }
 
     DelegateChoice { roleValue: "easyEffects"; AndroidEasyEffectsToggle {
