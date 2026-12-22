@@ -21,5 +21,5 @@ QuickToggleModel {
         }
     }
 
-    tooltipText: Translation.tr("Dark Mode")
+    tooltipText: Translation.tr("Dark Mode | Right-click to configure")
 }

@@ -16,4 +16,8 @@ QuickToggleButton {
             Quickshell.execDetached([Directories.wallpaperSwitchScriptPath, "--mode", "dark", "--noswitch"]);
         }
     }
+
+    StyledToolTip {
+        text: Translation.tr("Dark Mode | Right-click to configure")
+    }
 }
