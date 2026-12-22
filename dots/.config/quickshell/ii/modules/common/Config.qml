@@ -360,6 +360,9 @@ Singleton {
             }
 
             property JsonObject light: JsonObject {
+                property JsonObject themeMode: JsonObject {
+                    property bool automatic: true
+                }
                 property JsonObject night: JsonObject {
                     property bool automatic: true
                     property string from: "19:00" // Format: "HH:mm", 24-hour time
